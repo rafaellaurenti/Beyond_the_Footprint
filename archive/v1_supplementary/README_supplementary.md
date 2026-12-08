@@ -1,6 +1,6 @@
 # Supplementary tables of the submitted version
 
-These files belong to the original submission of CLRC-D-26-00768. They are kept for comparison. The supplementary material of revision 1 is in `supplementary/`.
+These files belong to the original submission of CLRC-D-26-00768. They are kept for comparison. The supplementary material of revision 1 is in `archive/r1_supplementary/`, and that of revision 2 is in `supplementary/`.
 
 They are regenerated from the source workbook by:
 

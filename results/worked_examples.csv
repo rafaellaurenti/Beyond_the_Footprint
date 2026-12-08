@@ -1,0 +1,8 @@
+category_id,category,domain,E0,Rb,Rt,L,technology_measure,Rt_applied,reference_2050_kg,coordinated_2050_kg,combined_cut_full_adoption
+food_and_drink_meat,Food and drink - Meat,Food and drink,289.9323,0.8,0.7,1.0,generic supply-side cut,0.7,198.7020570806913,21.422398849757336,0.94
+local_transport_cars,Local transport - Cars,Local transport,104.1669,0.5,0.7,1.0,generic supply-side cut (vehicle manufacture),0.7,71.38969100620615,16.933155319691505,0.85
+other_consumption_hotels_cafes_and_restaurants,"Other consumption - Hotels, cafés and restaurants",Other consumption,200.3526,0.0,0.7,1.0,generic supply-side cut,0.7,137.30955040699126,62.17779096356077,0.7
+flights_passenger_flights,Flights - Passenger flights,Flights,849.8395,0.75,0.7,1.0,generic supply-side cut (incl. non-CO2 effects),0.7,582.4285767347279,64.00158175316045,0.925
+clothing_and_shoes_clothing,Clothing and shoes - Clothing,Clothing and shoes,177.6083,0.75,0.7,1.0,generic supply-side cut,0.7,121.72198325127813,15.747813854199231,0.925
+local_transport_direct_emissions_from_vehicle_use,Local transport - Direct emissions from vehicle use,Local transport,410.0331,0.0,1.0,1.0,vehicle electrification (tailpipe emissions),1.0,281.01187912203227,6.057842014691007,1.0
+housing_district_heating_and_other_energy_for_heating_and_cooling,Housing - District heating and other energy for heating and cooling,Housing,506.3924,0.1,1.0,0.95,CCS in district heating,1.0,347.0507134597568,25.319620991564964,1.0

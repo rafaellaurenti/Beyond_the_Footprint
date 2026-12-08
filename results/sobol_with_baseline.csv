@@ -1,0 +1,14 @@
+param,description,ST_2050
+tau,generic supply-side intensity cut by 2050,0.7724409320804632
+v,consumption volume growth per year,0.11077161161791754
+k,adoption speed,0.039152058300487035
+e0_scale,"baseline level, share of 2022 estimate",0.03252321659499879
+kappa,CCS capture in district heating,0.02849874738867105
+g,autonomous intensity decline per year,0.015656982795734308
+beta,"behavioural potentials, share of central",0.013987633155824136
+lam_h,hard-to-change adoption ceilings,0.00808764434469307
+rho,re-spending of behavioural savings,0.004518451330410158
+t0_shift,"adoption timing shift, years",0.003553782716000635
+hh_scale,"household technology (EV, heating) potential",0.002495889739041187
+omega,"adoption overlap (0 independent, 1 nested)",0.0002259144478199398
+lam_o,other adoption ceilings,0.0001622334513063297

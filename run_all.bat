@@ -1,5 +1,5 @@
 @echo off
-REM Reproduces revision 1 end to end (Windows Command Prompt or Anaconda Prompt).
+REM Reproduces revision 2 end to end (Windows Command Prompt or Anaconda Prompt).
 cd /d "%~dp0"
 python scripts\revision_model.py data results || exit /b 1
 python scripts\make_figures.py results figures || exit /b 1

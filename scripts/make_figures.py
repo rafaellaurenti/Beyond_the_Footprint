@@ -1,4 +1,4 @@
-"""Figures 1 to 7 for revision 1, in the RISE colour scheme.
+"""Figures 1 to 7 for revision 2, in the RISE colour scheme. Revision 2 changes Fig. 2 only.
 
 Usage: python make_figures.py <results_dir> <fig_dir>
 
@@ -99,8 +99,10 @@ for i, (v, h) in enumerate(zip(top.E0, top.hot)):
 a.set_xlabel("kg CO$_2$e per capita per year"); xgrid(a); a.set_xlim(0, top.E0.max() * 1.18)
 a.tick_params(axis="y", length=0)
 panel(a, "a", "Twenty largest of 110 categories")
+a.text(0, -0.155, "*Project's Scenario 2 set; two of its nine categories rank 26 and 55", transform=a.transAxes,
+       fontsize=6.2, color=INK, va="top")
 hs = [Patch(facecolor=DCOL[d], edgecolor=EDGE[d] if DCOL[d] == YELLOW else DCOL[d], lw=0.5, label=d) for d in DOMAIN_ORDER]
-hs.append(Line2D([], [], marker="o", ls="", color=PINK, ms=3.5, label="Hotspot set"))
+hs.append(Line2D([], [], marker="o", ls="", color=PINK, ms=3.5, label="Priority hotspot set*"))
 a.legend(handles=hs, loc="lower right", fontsize=6.3, handlelength=1.1, handleheight=0.9)
 n = np.arange(1, len(cumdf) + 1); cs_ = 100 * cumdf.cum_share.values
 b.fill_between(n, 0, cs_, color=MINT, lw=0)
@@ -110,13 +112,17 @@ b.axhline(req, color=BLACK, ls=(0, (5, 2)), lw=1)
 b.text(len(cumdf), req + 2.5, f"Required cut to 1.0 t: {req:.0f}%", ha="right", fontsize=6.8, color=BLACK)
 hot = 100 * ceil["hot_share"]
 b.axhline(hot, color=PINK, lw=1, ls=(0, (1.2, 1.4)))
-b.text(len(cumdf), hot - 6, f"Hotspot ceiling: {hot:.0f}%", ha="right", fontsize=6.8, color=PINK, fontweight="semibold")
+b.text(len(cumdf), hot - 6, f"Priority-set ceiling: {hot:.0f}%", ha="right", fontsize=6.8, color=PINK, fontweight="semibold")
+top9 = 100 * cumdf.cum_share.values[8]
+b.plot(9, top9, "o", ms=4.2, color=PINK, mec=WHITE, mew=0.8, zorder=5)
+b.annotate(f"Nine largest: {top9:.0f}%", xy=(9, top9), xytext=(12, 8), fontsize=6.6, color=PINK, ha="left",
+           va="center", arrowprops=dict(arrowstyle="-", color=PINK, lw=0.7))
 b.annotate("", xy=(104, req), xytext=(104, hot), arrowprops=dict(arrowstyle="<->", color=DARK, lw=0.7))
-b.text(102, (req + hot) / 2, "Shortfall of\nhotspot strategy", ha="right", va="center", fontsize=6.5, color=DARK)
+b.text(102, (req + hot) / 2, "Shortfall of\npriority set", ha="right", va="center", fontsize=6.5, color=DARK)
 nf = ceil["n_categories_full_removal"]; ynf = cs_[nf - 1]
 b.plot(nf, ynf, "o", ms=4.5, color=PETROL, mec=WHITE, mew=0.8, zorder=5)
-b.annotate(f"{nf} categories needed\neven at 100% elimination", xy=(nf, ynf), xytext=(nf + 6, 22),
-           fontsize=6.8, color=PETROL, arrowprops=dict(arrowstyle="-", color=PETROL, lw=0.7))
+b.annotate(f"{nf} categories needed\neven at 100% elimination", xy=(nf, ynf), xytext=(nf + 3, 17),
+           fontsize=6.8, color=PETROL, arrowprops=dict(arrowstyle="-", color=PETROL, lw=0.7, relpos=(0.05, 1)))
 b.set_xlabel("Number of categories addressed, largest first"); b.set_ylabel("Cumulative share of baseline (%)")
 b.set_xlim(0, len(cumdf) + 1); b.set_ylim(0, 102); b.grid(color=GRID, lw=0.7); b.set_axisbelow(True)
 panel(b, "b", "Cumulative coverage of the footprint")

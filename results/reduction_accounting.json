@@ -1,0 +1,15 @@
+{
+  "baseline_t": 5.735436571999999,
+  "reference_2050_t": 3.9307212239278915,
+  "coordinated_2050_t": 0.9851676769011735,
+  "total_cut_t": 4.750268895098825,
+  "reference_trend_cut_t": 1.8047153480721079,
+  "lever_cut_t": 2.9455535470267185,
+  "city_levers_t": 1.4893902059051736,
+  "city_share_of_lever_cut": 0.5056401732735717,
+  "city_share_of_total_cut": 0.31353808358972657,
+  "reference_share_of_total_cut": 0.37991856628035414,
+  "lifestyle_infra_below_reference_t": 1.2970942623488888,
+  "lifestyle_infra_share_of_lever_cut": 0.4403567077088764,
+  "lifestyle_infra_share_of_total_cut": 0.2730570186641832
+}

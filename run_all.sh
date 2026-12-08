@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Reproduces revision 1 end to end (macOS, Linux, Git Bash on Windows).
+# Reproduces revision 2 end to end (macOS, Linux, Git Bash on Windows).
 set -euo pipefail
 cd "$(dirname "$0")"
 PY="${PYTHON:-python}"

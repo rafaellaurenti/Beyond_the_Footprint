@@ -1,0 +1,41 @@
+{
+  "central_level": {
+    "p05_2050": 0.8966550967478321,
+    "median_2050": 0.9852481640112736,
+    "p95_2050": 1.0735655088968767,
+    "share_2050_le_target": 0.575439453125,
+    "share_2030_le_target": 0.4010009765625
+  },
+  "central_composition": {
+    "p05_2050": 0.9380645936247559,
+    "median_2050": 0.9859703144084253,
+    "p95_2050": 1.032984332136432,
+    "share_2050_le_target": 0.68841552734375,
+    "share_2030_le_target": 0.0
+  },
+  "central_level_and_composition": {
+    "p05_2050": 0.88556179422519,
+    "median_2050": 0.9851762168043394,
+    "p95_2050": 1.0891730439023204,
+    "share_2050_le_target": 0.57525634765625,
+    "share_2030_le_target": 0.40252685546875
+  },
+  "joint_12_parameters_plus_baseline": {
+    "p05_2050": 0.9003991456157092,
+    "median_2050": 1.8260544503384415,
+    "p95_2050": 2.9000590371915345,
+    "share_2050_le_target": 0.08331298828125,
+    "share_2030_le_target": 0.1221923828125
+  },
+  "joint_12_parameters_fixed_baseline": {
+    "share_2050_le_target": 0.08056640625,
+    "median_2050": 1.8315752892444355
+  },
+  "settings": {
+    "level_range": 0.1,
+    "composition_lognormal_sigma": 0.2,
+    "n": 16384,
+    "break_even_level": 1.0150556331136251
+  },
+  "sobol_ST_2050_baseline_level": 0.03252321659499879
+}
