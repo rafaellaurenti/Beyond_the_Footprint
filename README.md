@@ -1,17 +1,6 @@
 # Beyond the footprint: the urban consumption gap and the limits of hotspot strategies in city climate governance
 
-Reproducibility package for the article (manuscript CLRC-D-26-00768, revision 2).
-
-## What changed in revision 2
-
-Revision 2 responds to Reviewer 3. It adds analyses and corrects labels. It changes no central result of revision 1.
-
-- **Hotspot set.** The hotspot set is the priority set of the project's Scenario 2, chosen by policy focus. It holds 45% of the baseline. It is not the nine largest categories, which hold 53%. `hotspot_definitions.csv` repeats the hotspot scenario for the nine, twelve, twenty and thirty largest categories. Fig. 2 now marks both shares.
-- **Reduction accounting.** `reduction_accounting.json` states the total cut from the 2022 baseline, the part delivered by the reference trend and the share of the levers within the city's portfolio against both reference points. `shapley_sensitivity.csv` recomputes the Shapley decomposition when one parameter changes.
-- **Supply-side cut.** The model now accepts category-specific supply-side cuts. `differentiated_technology.csv` tests lower cuts for food and flights. `worked_examples.csv` traces seven categories.
-- **Baseline uncertainty.** `baseline_uncertainty.json` and `sobol_with_baseline.csv` vary the level and composition of the 2022 baseline. The main global sensitivity analysis still holds the baseline fixed, so its results are unchanged.
-- **One-at-a-time tests.** Three new rows: food and flights at a 50% supply-side cut, and the baseline level at ±10%.
-- **Checks.** `check_run.py` adds checks for every new value reported in the revised manuscript.
+Reproducibility package for the article
 
 ## Quick start
 
